@@ -1,6 +1,6 @@
 # Maize-production 
 
-## 1. The Real-World Problem
+## 1.The Real-World Problem
 
 Smallholder maize farmers in Nandi County, Kenya lose their harvest because they do not know when drought or fall armyworm will come.
 This affects small farmers and their families who depend on maize for food and income. When harvest fails, families have no food and no money for school fees.
